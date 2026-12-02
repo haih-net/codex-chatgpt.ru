@@ -3,10 +3,9 @@ import { theme } from '../../../theme'
 
 export const ChatWidgetContainer = styled.div`
   position: fixed;
-  top: 8px;
-  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  right: calc(16px + env(safe-area-inset-right, 0px));
   @media (min-width: 800px) {
-    top: auto;
     bottom: 24px;
     right: 24px;
   }
