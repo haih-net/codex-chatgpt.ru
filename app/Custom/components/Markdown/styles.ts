@@ -70,7 +70,7 @@ export const markdownStyles = `
     border: 0;
     padding: 0;
     font-size: 0.95em;
-    white-space: pre;
+    white-space: pre-line;
   }
 
   /* Keep native highlighting readable on any parent background. */
