@@ -1,4 +1,5 @@
 import type * as React from 'react'
+import { Link } from 'react-router'
 import { WikiSection } from 'app/Custom/pages/Wiki/Section'
 
 export const Page: React.FC = () => (
@@ -33,6 +34,14 @@ export const Page: React.FC = () => (
       загрузки файлов при этом остаются на обычном подключении, а Codex
       обращается к OpenAI через свой сервер. В статье — конфиги Codex и Traefik,
       исправление ошибки запуска и наблюдения за работой приложения.
+    </p>
+    <p>
+      <Link to="/wiki/experiments/desktop-custom-codex">
+        Запуск графического ChatGPT с кастомным Codex
+      </Link>{' '}
+      проверяет собственный бинарник и отдельный профиль. В опыте разобраны
+      дополнительные инструкции GUI, изменения конфигурации и неудачные попытки
+      отключить Local Work executor.
     </p>
   </WikiSection>
 )
